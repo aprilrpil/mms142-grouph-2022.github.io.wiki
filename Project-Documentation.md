@@ -16,7 +16,7 @@ December 18, 2022
 MMS 142 Internet Technologies and Web Development, A.Y. 2022-2023 1st Trimester
 
 ### Project Summary
-ddfsdgs
+Define and describe disruptive technologies and identify an example of disruptive technology. Examine and discuss why it is a disruptive technology and how. Publish the group activity report as a website or webpage using GitHub Pages.
 
 ### Objectives:
 1. define and describe disruptive technologies
@@ -38,7 +38,7 @@ ddfsdgs
 
 ### Project Documentation Table
 
-| Phase | Phase Manager | Contributors | Date Started | Date Completed | Description |
+| Phase | Phase Lead Manager | Contributors | Date Started | Date Completed | Description |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | Topic Selection | Parcon | Puda, Ponciano, Rabara, Recto | December 3 | December 6 | Select a disruptive technology and have it approved as the group's chosen topic. |
 | Conceptualization/Brainstorming Phase | Parcon | Puda, Pil, Rabara | December 8 | December 10 | Discuss the topic and agree on the scope of the report - what points of the disruptive technology will the report focus on? |
@@ -50,3 +50,5 @@ ddfsdgs
 | Debug Errors | Pil |  | December 14 | December 18 | Fix found errors on the website. |
 | Wiki Documentation | Pil |  | December 18 | December 18 | Document the process of the project. |
 
+
+---

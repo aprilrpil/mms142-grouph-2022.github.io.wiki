@@ -25,10 +25,10 @@ Define and describe disruptive technologies and identify an example of disruptiv
 3. Publish the Report Using GitHub Pages
 
 #### Key roles:
-- Lead manager: Pamela Mae Parcon
-- Organizer: Frances Adelaide Rabara
-- Lead writers: Bea Phoemela Recto and Jeneen Antoinette Louise Puda 
-- Lead Web Coder: April Rose Pil
+- **Lead manager:** Pamela Mae Parcon
+- **Organizer:** Frances Adelaide Rabara
+- **Lead writers:** Bea Phoemela Recto and Jeneen Antoinette Louise Puda 
+- **Lead Web Coder:** April Rose Pil
 
 ### Project Documentation Table
 
@@ -38,7 +38,7 @@ Define and describe disruptive technologies and identify an example of disruptiv
 | Conceptualization/Brainstorming Phase | Parcon | Puda, Pil, Rabara | December 8 | December 10 | Discuss the topic and agree on the scope of the report - what points of the disruptive technology will the report focus on? |
 | Research and Writing | Rabara | Recto, Puda, Parcon, Pavillar, Perez, Portugal, Reyes | December 8 | December 17 | Gather materials on chosen disruptive technology and begin drafting essays for the online report. |
 | Editing and Proofreading | Rabara | Puda, Parcon, Recto, Pil | December 15 | December 17 | Read over written essays and make sure the grammar used is correct, the main points are factual, and all essays are properly cited. |
-| Content Formatting | Pil & Parcon | Rabara, Ponciano | December 15 | December 17 | Format the articles with markdown language to make integration to GitHub Pages easier. |
+| Content Transfer and Formatting | Pil & Parcon | Rabara, Ponciano, Puda, Perez, Reyes, Recto | December 15 | December 17 | Transfer articles from [Gdocs](https://docs.google.com/document/d/1Jgd9bfdMGXSTYHDKzbCKX4yBXq7uwwrxNT89RT_ZYZM/edit#heading=h.ako89joyjswo) to GitHub, and format the articles with markdown language to make integration to GitHub Pages easier. |
 | Website Initiation and Resource Gathering | Pil | Reyes | December 12 | December 14 | Create a Github repository for the group and initialize it with a README file to publish the website or launch the website. Gather resources to refer to in setting up the website |
 | Fixing Webpages Look and Interface (Web layout and design) | Pil | Parcon | December 14 | December 18 | Modify the website |
 | Debug Errors | Pil |  | December 14 | December 18 | Fix found errors on the website. |

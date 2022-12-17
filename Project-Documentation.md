@@ -6,19 +6,19 @@ Here is the link to the website: https://aprilrpil.github.io/mms142-grouph-2022.
 
 ## Project Documentation
 
-### Project Title:
+### Project Title
 Group Activity: Disruptive Technologies
 
-### Due Date:
+### Due Date
 December 18, 2022
 
-### Course:
+### Course
 MMS 142 Internet Technologies and Web Development, A.Y. 2022-2023 1st Trimester
 
 ### Project Summary
 ddfsdgs
 
-### Objective:
+### Objectives:
 1. define and describe disruptive technologies
 2. give an example of a disruptive technology and
 3. explain why and how the given example disrupts the status quo of the market/field/practice it is disrupting
@@ -28,12 +28,25 @@ ddfsdgs
 ### Phases of the Project
 1. Focus or Topic Selection
 2. Research and Writing Phase
-3. Publish Report Using GitHub Pages
+3. Publish the Report Using GitHub Pages
 
-#### Leading members:
+#### Key roles:
 - Lead manager: Pamela Mae Parcon
 - Organizer: Frances Adelaide Rabara
 - Lead writers: Bea Phoemela Recto and Jeneen Antoinette Louise Puda 
 - Lead Web Coder: April Rose Pil
 
 ### Project Documentation Table
+
+| Phase | Phase Manager | Contributors | Date Started | Date Completed | Description |
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| Topic Selection | Parcon | Puda, Ponciano, Rabara, Recto | December 3 | December 6 | Select a disruptive technology and have it approved as the group's chosen topic. |
+| Conceptualization/Brainstorming Phase | Parcon | Puda, Pil, Rabara | December 8 | December 10 | Discuss the topic and agree on the scope of the report - what points of the disruptive technology will the report focus on? |
+| Research and Writing | Rabara | Recto, Puda, Parcon, Pavillar, Perez, Portugal, Reyes | December 8 | December 17 | Gather materials on chosen disruptive technology and begin drafting essays for the online report. |
+| Editing and Proofreading | Rabara | Puda, Parcon, Recto, Pil | December 15 | December 17 | Read over written essays and make sure the grammar used is correct, the main points are factual, and all essays are properly cited. |
+| Content Formatting | Pil & Parcon | Rabara, Ponciano | December 15 | December 17 | Format the articles with markdown language to make integration to GitHub Pages easier. |
+| Website Initiation and Resource Gathering | Pil | Reyes | December 12 | December 14 | Create a Github repository for the group and initialize it with a README file to publish the website or launch the website. Gather resources to refer to in setting up the website |
+| Fixing Webpages Look and Interface (Web layout and design) | Pil | Parcon | December 14 | December 18 | Modify the website |
+| Debug Errors | Pil |  | December 14 | December 18 | Fix found errors on the website. |
+| Wiki Documentation | Pil |  | December 18 | December 18 | Document the process of the project. |
+

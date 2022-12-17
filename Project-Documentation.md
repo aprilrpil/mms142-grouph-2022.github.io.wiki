@@ -1,10 +1,4 @@
-Welcome to the mms142-grouph-2022.github.io wiki!
-
-Here is the link to the website: https://aprilrpil.github.io/mms142-grouph-2022.github.io/
-
----
-
-## Project Documentation
+## Group Activity for MMS 142 A.Y. 2022-2023 1st Trimester
 
 ### Project Title
 Group Activity: Disruptive Technologies

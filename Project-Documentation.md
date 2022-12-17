@@ -18,7 +18,7 @@ MMS 142 Internet Technologies and Web Development, A.Y. 2022-2023 1st Trimester
 ### Project Summary
 Define and describe disruptive technologies and identify an example of disruptive technology. Examine and discuss why it is a disruptive technology and how. Publish the group activity report as a website or webpage using GitHub Pages.
 
-### Objectives:
+### Objectives
 1. define and describe disruptive technologies
 2. give an example of a disruptive technology and
 3. explain why and how the given example disrupts the status quo of the market/field/practice it is disrupting

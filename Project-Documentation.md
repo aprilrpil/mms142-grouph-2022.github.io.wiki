@@ -41,6 +41,7 @@ Define and describe disruptive technologies and identify an example of disruptiv
 | Content Transfer and Formatting | Pil & Parcon | Rabara, Ponciano, Puda, Perez, Reyes, Recto | December 15 | December 17 | Transfer articles from [Gdocs](https://docs.google.com/document/d/1Jgd9bfdMGXSTYHDKzbCKX4yBXq7uwwrxNT89RT_ZYZM/edit#heading=h.ako89joyjswo) to GitHub, and format the articles with markdown language to make integration to GitHub Pages easier. |
 | Website Initiation and Resource Gathering | Pil | Reyes | December 12 | December 14 | Create a Github repository for the group and initialize it with a README file to publish the website or launch the website. Gather resources to refer to in setting up the website |
 | Fixing Webpages Look and Interface (Web layout and design) | Pil | Parcon | December 14 | December 18 | Modify the website |
+| Quality Check | Puda | Parcon, Rabara | December 18 | December 18 | Check quality of website and for error. |
 | Code Cleanup and Debug Errors | Pil | Puda, Parcon | December 14 | December 18 | Fix found errors on the website. |
 | Wiki Documentation | Pil |  | December 18 | December 18 | Document the process of the project. |
 

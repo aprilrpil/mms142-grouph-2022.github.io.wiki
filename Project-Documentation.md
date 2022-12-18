@@ -37,11 +37,11 @@ Define and describe disruptive technologies and identify an example of disruptiv
 | Topic Selection | Parcon | Puda, Ponciano, Rabara, Recto | December 3 | December 6 | Select a disruptive technology and have it approved as the group's chosen topic. |
 | Conceptualization/Brainstorming Phase | Parcon | Puda, Pil, Rabara | December 8 | December 10 | Discuss the topic and agree on the scope of the report - what points of the disruptive technology will the report focus on? |
 | Research and Writing | Rabara | Recto, Puda, Parcon, Pavillar, Perez, Portugal, Reyes | December 8 | December 17 | Gather materials on chosen disruptive technology and begin drafting essays for the online report. |
-| Editing and Proofreading | Rabara | Puda, Parcon, Recto, Pil | December 15 | December 17 | Read over written essays and make sure the grammar used is correct, the main points are factual, and all essays are properly cited. |
+| Editing and Proofreading Writeups | Rabara | Puda, Parcon, Recto, Pil | December 15 | December 17 | Read over written essays and make sure the grammar used is correct, the main points are factual, and all essays are properly cited. |
 | Content Transfer and Formatting | Pil & Parcon | Rabara, Ponciano, Puda, Perez, Reyes, Recto | December 15 | December 17 | Transfer articles from [Gdocs](https://docs.google.com/document/d/1Jgd9bfdMGXSTYHDKzbCKX4yBXq7uwwrxNT89RT_ZYZM/edit#heading=h.ako89joyjswo) to GitHub, and format the articles with markdown language to make integration to GitHub Pages easier. |
 | Website Initiation and Resource Gathering | Pil | Reyes | December 12 | December 14 | Create a Github repository for the group and initialize it with a README file to publish the website or launch the website. Gather resources to refer to in setting up the website |
 | Fixing Webpages Look and Interface (Web layout and design) | Pil | Parcon | December 14 | December 18 | Modify the website |
-| Debug Errors | Pil |  | December 14 | December 18 | Fix found errors on the website. |
+| Code Cleanup and Debug Errors | Pil | Puda, Parcon | December 14 | December 18 | Fix found errors on the website. |
 | Wiki Documentation | Pil |  | December 18 | December 18 | Document the process of the project. |
 
 
